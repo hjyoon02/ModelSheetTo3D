@@ -1,0 +1,35 @@
+name: ModelSheetTo3D
+
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.11
+  - pytorch=2.6.0
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=12.6
+  - pip
+  - numpy
+  - scipy
+  - matplotlib
+  - pillow
+  - tqdm
+  - scikit-image
+  - scikit-learn
+  - opencv
+  - trimesh
+  - imageio
+  - python-dotenv
+  - pip:
+      - nvdiffrast @ git+https://github.com/NVlabs/nvdiffrast.git
+      - igl
+      - hdbscan
+      - gco-wrapper
+      - pymeshlab
+      - pyrender
+      - pytorch3d @ git+https://github.com/facebookresearch/pytorch3d.git
+      - rembg

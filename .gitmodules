@@ -1,0 +1,3 @@
+[submodule "APAP"]
+	path = APAP
+	url = https://github.com/KAIST-Visual-AI-Group/APAP.git
